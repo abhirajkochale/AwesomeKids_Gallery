@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.wrangler/
+playwright-report/
+test-results/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
